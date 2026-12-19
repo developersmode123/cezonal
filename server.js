@@ -1,3 +1,4 @@
+
 require("dotenv").config();
 
 const express = require("express");
@@ -79,15 +80,20 @@ app.post("/api/subscribe", async (req, res) => {
         try {
             await sendEmail(
                 email,
-                "Welcome to Cezonal!",
-                `Thank you for subscribing to Cezonal.
+                "Thank you for subscribing to Cezonal",
+                `Dear Subscriber,
 
-Stay connected with our latest company updates,
-business developments and announcements.
+Thank you for subscribing to Cezonal.
 
-We look forward to growing together.
+You're now connected to our journey. Stay informed about our latest company announcements, business developments, innovations and important updates across our businesses.
 
+We look forward to keeping you informed as we continue to grow.
+
+Warm regards,
+Team Cezonal
 Cezonal Solutions Private Limited
+https://www.cezonalsolutions.com
+
 Cezonal isn't just a name. It's a mission statement.`
             );
 
