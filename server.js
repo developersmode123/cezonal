@@ -26,7 +26,7 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 const FROM_EMAIL = process.env.FROM_EMAIL;
 const PORT = process.env.PORT || 3000;
 
-const SERVER_VERSION = "1.0.2";
+const SERVER_VERSION = "1.0.3";
 
 // REQUEST LOGS
 
@@ -168,10 +168,7 @@ We look forward to keeping you informed as we continue to grow.
 
 Warm regards,
 Team Cezonal
-Cezonal Solutions Private Limited
-https://www.cezonalsolutions.com
-
-Cezonal isn't just a name. It's a mission statement.`
+Cezonal Solutions Private Limited`
             );
 
             emailSent = true;
